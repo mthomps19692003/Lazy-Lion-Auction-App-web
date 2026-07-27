@@ -13,7 +13,7 @@ The site is built with static HTML and CSS. It does not require a build process,
 | `privacy.html` | Privacy policy describing local storage, synchronization, exports, backups, and security |
 | `release.html` | Current release information and packaging notes |
 | `technology.html` | Development stack, architecture, database, networking, security, and release tooling |
-| `screenshots.html` | Application screenshot gallery (content still to be added) |
+| `screenshots.html` | Application screenshot gallery covering the primary auction workflow |
 
 ## Product Overview
 
@@ -78,7 +78,7 @@ The repository can be hosted by any static website provider, including GitHub Pa
 
 Before publishing:
 
-1. Complete and verify `screenshots.html` and its image assets.
+1. Verify `screenshots.html` and its image assets against the current application release.
 2. Test every navigation and internal page link.
 3. Review product version and release date against the packaged installer.
 4. Review the privacy policy whenever data handling or network features change.
