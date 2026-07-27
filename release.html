@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Release Notes - Lazy Lions Auction Manager</title>
+  <meta name="description" content="Latest release notes for Lazy Lions Auction Manager, including version details, auction workflow features, reliability improvements, packaging, and known notes." />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --panel: #111827;
+      --card: #1f2937;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #45e3a6;
+      --accent-dark: #078bc7;
+      --border: #334155;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, var(--bg), #020617);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .site-header {
+      background: #020617;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .site-header-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 1.35rem;
+      font-weight: bold;
+    }
+
+    .brand-mark {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      border: 2px solid var(--accent);
+      border-radius: 12px;
+      background: linear-gradient(145deg, #0b2231, #123b4b);
+      color: var(--accent);
+      box-shadow: 0 0 18px rgba(69, 227, 166, 0.22);
+      font-size: 0.95rem;
+      letter-spacing: -1px;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .site-nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 0.95rem;
+    }
+
+    .site-nav a:hover,
+    .site-nav a:focus-visible { color: var(--accent); }
+
+    header {
+      padding: 44px 20px;
+      text-align: center;
+      background: rgba(15, 23, 42, 0.85);
+      border-bottom: 1px solid var(--border);
+    }
+
+    header h1 {
+      margin: 0 0 12px;
+      font-size: clamp(2rem, 5vw, 2.45rem);
+    }
+
+    header p {
+      max-width: 880px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 36px 20px;
+    }
+
+    section {
+      margin-bottom: 30px;
+      background: rgba(17, 24, 39, 0.85);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+    }
+
+    h2 { margin-top: 0; color: var(--accent); }
+    h3 { margin-top: 0; color: var(--text); }
+    p, li { color: var(--muted); }
+    ul { padding-left: 22px; }
+    li { margin-bottom: 7px; }
+    a { color: var(--accent); }
+
+    .release-summary {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .summary-card,
+    .change-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px;
+    }
+
+    .summary-card strong {
+      display: block;
+      color: var(--text);
+      font-size: 1.25rem;
+      margin-top: 4px;
+    }
+
+    .change-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin-top: 18px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(69, 227, 166, 0.12);
+      border: 1px solid rgba(69, 227, 166, 0.42);
+      border-radius: 8px;
+      color: var(--text);
+      font-weight: bold;
+      padding: 6px 10px;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 20px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #020617;
+      font-size: 0.95rem;
+    }
+
+    footer a { color: var(--accent); }
+
+    @media (max-width: 620px) {
+      .site-header-inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      section { padding: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="index.html" aria-label="Lazy Lions Auction Manager home">
+        <span class="brand-mark" aria-hidden="true">LL</span>
+        <span>Lazy Lions</span>
+      </a>
+      <nav class="site-nav" aria-label="Site navigation">
+        <a href="index.html">Home</a>
+        <a href="release.html">Release</a>
+        <a href="technology.html">Technology</a>
+        <a href="screenshots.html">Screenshots</a>
+        <a href="helppage.html">Help</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </div>
+
+  <header>
+    <h1>Latest Release</h1>
+    <p>Release notes for the current Lazy Lions Auction Manager build, including the capabilities designed for auction owners, managers, clerks, cashiers, and registration teams.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Lazy Lions Auction Manager 1.0.0</h2>
+      <p>Version 1.0.0 is the initial packaged Windows release. It delivers the complete in-person auction workflow—from catalog preparation and bidder registration through live sale entry, checkout, consignor settlement, reporting, and final closeout.</p>
+
+      <div class="release-summary">
+        <div class="summary-card"><span>Version</span><strong>1.0.0</strong></div>
+        <div class="summary-card"><span>Release Type</span><strong>Initial Release</strong></div>
+        <div class="summary-card"><span>Package Date</span><strong>July 27, 2026</strong></div>
+        <div class="summary-card"><span>Primary Platform</span><strong>Windows x64</strong></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>What's Included</h2>
+      <div class="change-grid">
+        <div class="change-card">
+          <span class="badge">Auction Preparation</span>
+          <h3>Events, consignors, lots, and bidders</h3>
+          <p>Create auction events, register sellers, catalog lots with reserves and photos, register bidders, and print lot labels, inventory sheets, and bidder cards.</p>
+        </div>
+
+        <div class="change-card">
+          <span class="badge">Live Auction</span>
+          <h3>Fast sale-result entry</h3>
+          <p>Record winning bidders and hammer prices, mark lots passed, withdrawn, or no-sale, navigate the ready catalog, and correct the latest result with permanent audit history.</p>
+        </div>
+
+        <div class="change-card">
+          <span class="badge">Checkout</span>
+          <h3>Invoices, payments, refunds, and receipts</h3>
+          <p>Calculate premium and tax, accept cash, check, card, or split payments, apply documented adjustments, process controlled refunds, reconcile drawers, and print detailed receipts.</p>
+        </div>
+
+        <div class="change-card">
+          <span class="badge">Settlements</span>
+          <h3>Consignor proceeds and payouts</h3>
+          <p>Calculate gross sales, commissions, deductions, and net proceeds; require manager approval; record payout methods and references; and print seller statements.</p>
+        </div>
+
+        <div class="change-card">
+          <span class="badge">Local-Network Sync</span>
+          <h3>Coordinate several workstations</h3>
+          <p>Run an auction host and connect registration, auction, and checkout computers on a trusted local network while keeping a dedicated database on each workstation.</p>
+        </div>
+
+        <div class="change-card">
+          <span class="badge">Staff Security</span>
+          <h3>Roles, PINs, locks, and audit history</h3>
+          <p>Create individual staff accounts, assign built-in or custom roles, protect sensitive corrections with manager approval, prevent simultaneous financial edits, and review searchable audit activity.</p>
+        </div>
+
+        <div class="change-card">
+          <span class="badge">Reports and Closeout</span>
+          <h3>Review the complete auction</h3>
+          <p>Review sales, invoices, payments, tax, unsold inventory, settlements, and drawers; export CSV, Excel, and PDF reports; resolve closeout blockers; and create a verified final package.</p>
+        </div>
+
+        <div class="change-card">
+          <span class="badge">Import and Backup</span>
+          <h3>Bring in data and protect records</h3>
+          <p>Validate CSV, ZIP, or Excel import packages before applying them, create automatic and manual verified backups, save external copies, and safely restore auction data.</p>
+        </div>
+
+        <div class="change-card">
+          <span class="badge">Auction Hardware</span>
+          <h3>Scanning, receipt printing, and cash drawers</h3>
+          <p>Use keyboard-mode barcode or QR scanners, print Code 39 labels and bidder cards, configure receipt printers, and operate supported printer-connected cash drawers.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Reliability and Operational Safeguards</h2>
+      <ul>
+        <li>Automatic verified backups are created periodically and during normal application shutdown.</li>
+        <li>Invoices and settlements use temporary workstation locks to prevent conflicting financial changes.</li>
+        <li>Payments cannot exceed the current authoritative balance, and invoices cannot be finalized with an outstanding balance.</li>
+        <li>Refunds, adjustments, reopen actions, returns, transfers, and other corrections require reasons and preserve history.</li>
+        <li>Imports are previewed and validated before live records change, with rollback if a record fails.</li>
+        <li>Closeout identifies blockers such as unpaid invoices, open drawers, unpaid consignors, or pending synchronization.</li>
+        <li>Performance and memory-management improvements support longer auction sessions and larger record sets.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Packaging Notes</h2>
+      <p>The customer installer is named <strong>LazyLionsAuctionManagerSetup.exe</strong>. It includes the Windows x64 application, required .NET desktop and ASP.NET runtimes, and the SQLite native runtime, so no separate .NET installation is required.</p>
+      <p>An MSI package named <strong>LazyLionsAuctionManager.msi</strong> is also produced for the app's automatic-update service and managed deployment.</p>
+      <p>The release process supports Authenticode signing, trusted timestamps, signature verification, and SHA-256 release manifests. Upgrades replace program files without removing the user's database, photos, backups, or settings stored under local application data.</p>
+    </section>
+
+    <section>
+      <h2>Known Notes</h2>
+      <ul>
+        <li>Lazy Lions Auction Manager is a Windows desktop application packaged for x64 computers.</li>
+        <li>Multi-computer synchronization is intended for a trusted private local network.</li>
+        <li>Each workstation must keep its own local database; do not share the SQLite database file over the network.</li>
+        <li>Lot photos remain at their selected file locations and are not copied to other workstations by normal synchronization.</li>
+        <li>For a multi-computer auction, final closeout should be performed on the host after all workstations are connected and fully synchronized.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 CoreNucApps. All rights reserved.</p>
+    <p><a href="index.html">Home</a> | <a href="technology.html">Technology</a> | <a href="screenshots.html">Screenshots</a> | <a href="helppage.html">Help</a> | <a href="privacy.html">Privacy Policy</a></p>
+  </footer>
+</body>
+</html>
